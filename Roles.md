@@ -1,2 +1,2 @@
-Project manager: Joaquín
-Customer engineer: Jesús
+* Project manager: Joaquín
+* Customer engineer: Jesús
